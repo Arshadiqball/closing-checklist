@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "id": "till",
+      "done": true
+    },
+    {
+      "id": "lock",
+      "done": true
+    },
+    {
+      "id": "alarm",
+      "done": true
+    }
+  ]
+}
